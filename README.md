@@ -64,7 +64,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmad-kenzie-javas-niscala-533733426/">
+  <a href="https://www.linkedin.com/in/ahmad-kenzie-javas-niscala-660588358/">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/knzz.jn/">
